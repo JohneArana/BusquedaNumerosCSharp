@@ -1,0 +1,14 @@
+C:\Users\Jeremy\Desktop\BusquedaNumerosCSharp\bin\Debug\net10.0\BusquedaNumerosCSharp.exe
+C:\Users\Jeremy\Desktop\BusquedaNumerosCSharp\bin\Debug\net10.0\BusquedaNumerosCSharp.deps.json
+C:\Users\Jeremy\Desktop\BusquedaNumerosCSharp\bin\Debug\net10.0\BusquedaNumerosCSharp.runtimeconfig.json
+C:\Users\Jeremy\Desktop\BusquedaNumerosCSharp\bin\Debug\net10.0\BusquedaNumerosCSharp.dll
+C:\Users\Jeremy\Desktop\BusquedaNumerosCSharp\bin\Debug\net10.0\BusquedaNumerosCSharp.pdb
+C:\Users\Jeremy\Desktop\BusquedaNumerosCSharp\obj\Debug\net10.0\BusquedaNumerosCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jeremy\Desktop\BusquedaNumerosCSharp\obj\Debug\net10.0\BusquedaNumerosCSharp.AssemblyInfoInputs.cache
+C:\Users\Jeremy\Desktop\BusquedaNumerosCSharp\obj\Debug\net10.0\BusquedaNumerosCSharp.AssemblyInfo.cs
+C:\Users\Jeremy\Desktop\BusquedaNumerosCSharp\obj\Debug\net10.0\BusquedaNumerosCSharp.csproj.CoreCompileInputs.cache
+C:\Users\Jeremy\Desktop\BusquedaNumerosCSharp\obj\Debug\net10.0\BusquedaNumerosCSharp.dll
+C:\Users\Jeremy\Desktop\BusquedaNumerosCSharp\obj\Debug\net10.0\refint\BusquedaNumerosCSharp.dll
+C:\Users\Jeremy\Desktop\BusquedaNumerosCSharp\obj\Debug\net10.0\BusquedaNumerosCSharp.pdb
+C:\Users\Jeremy\Desktop\BusquedaNumerosCSharp\obj\Debug\net10.0\BusquedaNumerosCSharp.genruntimeconfig.cache
+C:\Users\Jeremy\Desktop\BusquedaNumerosCSharp\obj\Debug\net10.0\ref\BusquedaNumerosCSharp.dll
